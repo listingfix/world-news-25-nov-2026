@@ -1,0 +1,8 @@
+{
+  "name": "world-news-25-nov-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 1024x1024 world-news poster for 25 November 2026, entered in make.fun's news-image bounty.",
+  "license": "MIT"
+}

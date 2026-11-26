@@ -1,0 +1,6 @@
+makefun-keypair.json
+out/
+preview300.png
+transcripts.tar.gz
+*.tar.gz
+__pycache__/
